@@ -1,6 +1,46 @@
 # taixuan
 [Taixuan Sequence] Taixuan - The Grand Mystery ternary math core (81首/729赞)
 
-## Usage
+定名语义：太玄——玄者，幽推万类而不见其形；扬雄《太玄》三分法立玄，方、州、部、家四位八十一首（3⁴），每首九赞（3²），共七百二十九赞。
 
-本仓为文档/设计稿集合，无需安装，直接浏览文件即可。
+## 定名语义与工程映射
+
+| 道统语义 | 工程语义 |
+| --- | --- |
+| 玄，幽推万类而不见其形 | 平衡三进制（-1/0/+1）确定性运算基座，负数天然可表、全程整数无浮点 |
+| 方、州、部、家四位八十一首（3⁴） | `shou_code`/`shou_codes`：普通三进制四位码（0/1/2）定位 81 首 |
+| 每首九赞，共七百二十九赞 | `zan_code`/`zan_sequence`：四位首码＋两位赞码，729 个六位码两两不同 |
+| 玄之又玄，众妙之门（封印可验） | sha256 指纹 `seal`/`verify`/`verify_sequence`，篡改现形抛 TamperError |
+
+## 快速开始
+
+```bash
+python -m unittest discover        # 19 项单元测试
+python taixuan_cli.py self         # 六断言自检
+python taixuan_cli.py demo         # 演示
+python examples/demo.py            # 路径自举演示
+```
+
+```python
+from taixuan import BalancedTernary, zan_sequence, seal, verify_sequence
+
+print((BalancedTernary(7) * BalancedTernary(13)).value)  # 91，精确无浮点
+seq = zan_sequence()                                     # 729 赞规范序列
+fp = seal([[s, z, list(c)] for s, z, c in seq])
+verify_sequence(seq, fp)                                 # True；篡改抛 TamperError
+```
+
+## 六件套清单
+
+- `taixuan.py`：核心（平衡三进制运算＋八十一首/七百二十九赞编码＋指纹封印）
+- `test_taixuan.py`：19 项单元测试
+- `taixuan_cli.py`：CLI（self 六断言自检＋demo）
+- `examples/demo.py`：路径自举演示
+- `tests/regression.md`：R1 编码/运算分层、R2 扰动必变、R3 断言实跑三项回归
+- `README.md`＋`.gitignore`
+
+## 保存价值与利用方案
+
+保存价值：太玄是 Taixuan 序列中"三元数学"的确定性基座——平衡三进制给出无浮点误差的精确运算层，八十一首/七百二十九赞给出与《太玄》结构严格对应的规范编码层，指纹封印让任何序列篡改现形。与 taichu（振荡谱）、taishi（精确形量）、taisu（精确成分表）同谱系，补齐"数、形、质、序"中的序位。
+
+利用方案：①三值逻辑/三进制计算原型验证（负数天然可表，无需补码）；②作为元枢体系内确定性枚举与封印组件，为需要"结构唯一编码＋篡改现形"的场景（谱系编号、版本指纹）提供可复用件；③教学演示三分法与平衡三进制的差异（R1 回归即活教材）。
