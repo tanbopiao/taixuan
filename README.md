@@ -1,4 +1,6 @@
 # taixuan
+
+[中文](README.md) | English
 [Taixuan Sequence] Taixuan - The Grand Mystery ternary math core (81首/729赞)
 
 定名语义：太玄——玄者，幽推万类而不见其形；扬雄《太玄》三分法立玄，方、州、部、家四位八十一首（3⁴），每首九赞（3²），共七百二十九赞。
