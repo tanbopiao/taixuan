@@ -45,17 +45,17 @@ verify_sequence(seq, fp)                                 # True；篡改抛 Tamp
 
 保存价值：太玄是 Taixuan 序列中"三元数学"的确定性基座——平衡三进制给出无浮点误差的精确运算层，八十一首/七百二十九赞给出与《太玄》结构严格对应的规范编码层，指纹封印让任何序列篡改现形。与 taichu（振荡谱）、taishi（精确形量）、taisu（精确成分表）同谱系，补齐"数、形、质、序"中的序位。
 
-利用方案：①三值逻辑/三进制计算原型验证（负数天然可表，无需补码）；②作为元枢体系内确定性枚举与封印组件，为需要"结构唯一编码＋篡改现形"的场景（谱系编号、版本指纹）提供可复用件；③教学演示三分法与平衡三进制的差异（R1 回归即活教材）。
+利用方案：①三值逻辑/三进制计算原型验证（负数天然可表，无需补码）；②作为火斗云智AIOS内确定性枚举与封印组件，为需要"结构唯一编码＋篡改现形"的场景（谱系编号、版本指纹）提供可复用件；③教学演示三分法与平衡三进制的差异（R1 回归即活教材）。
 
 <!-- PORTAL:START (auto portal links, do not remove) -->
 
 ---
 
 <p align="center">
-  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🌐 <a href="https://www.huodouai.com">火斗云智AIOS · 官网</a> ｜
   🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
   🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
 </p>
 
-<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by 火斗云智AIOS</sub></p>
 <!-- PORTAL:END -->
